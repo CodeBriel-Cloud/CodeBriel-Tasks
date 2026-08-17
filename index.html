@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CodeBriel Tasks | Productivity Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <main class="app-container">
+
+
+        <!-- Header -->
+
+        <header class="app-header">
+
+            <div>
+
+                <p class="brand">CodeBriel</p>
+
+                <h1>My Tasks</h1>
+
+                <p class="subtitle">
+                    Plan it. Track it. Get it done.
+                </p>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- Add Task Form -->
+
+        <section class="task-form-section">
+
+            <form id="task-form">
+
+                <input
+                    type="text"
+                    id="task-input"
+                    placeholder="What do you need to get done?"
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" id="add-task-btn">
+                    Add Task
+                </button>
+
+            </form>
+
+        </section>
+
+
+
+        <!-- Task Statistics -->
+
+        <section class="task-stats">
+
+            <div class="stat-card">
+
+                <span>Total</span>
+
+                <strong id="total-tasks">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>Completed</span>
+
+                <strong id="completed-tasks">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>Pending</span>
+
+                <strong id="pending-tasks">
+                    0
+                </strong>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Task List -->
+
+        <section class="tasks-section">
+
+            <div class="section-heading">
+
+                <h2>Your Tasks</h2>
+
+                <button
+                    id="clear-completed"
+                    class="clear-btn"
+                    type="button"
+                >
+                    Clear Completed
+                </button>
+
+            </div>
+
+
+            <div id="task-list" class="task-list">
+
+                <!-- JavaScript will insert tasks here -->
+
+            </div>
+
+
+            <div id="empty-state" class="empty-state">
+
+                <div class="empty-icon">
+                    ✓
+                </div>
+
+                <h3>No tasks yet</h3>
+
+                <p>
+                    Add your first task and start getting things done.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Footer -->
+
+        <footer>
+
+            <p>
+                Built with HTML, CSS & JavaScript
+            </p>
+
+            <span>
+                © 2026 CodeBriel
+            </span>
+
+        </footer>
+
+
+    </main>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
